@@ -1,0 +1,1 @@
+This document explains the architecture of the SOC Alert Triage system.
